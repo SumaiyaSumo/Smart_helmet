@@ -1,0 +1,22 @@
+# Private hosting configuration and generated sharing archives
+/deployment/
+/team-share/
+api/.api-key
+.local-credentials.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+database/backups/
+
+# Full owner handoff contains credentials
+/Drive/
+
+/config/local.php
+/ai_service/emergency_vector_index.json
+/ai_service/emergency_vector_index.progress.json
